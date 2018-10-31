@@ -4,9 +4,9 @@ BADGraph is a multi-platform application. It currently runs on Linux and Mac 
 </ul>
 Please, download and uncompress the correct version of BADGraph:
 <ul>
- 	<li>BADGraph for MAC OSX machines: <a href="https://www.dropbox.com/s/09w67itauu8lfl5/QFLan.dmg?dl=0" target="_blank">MAC</a>;</li>
- 	<li>BADGraph for Windows machines running<strong> Java 64 </strong>bit: <a href="https://www.dropbox.com/s/rw2a74gafk6wzof/QFLan-win64.zip?dl=0" target="_blank">WINJava64</a>;</li>
- 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://www.dropbox.com/s/jewpaezi4nazyjs/QFLan-linux64.zip?dl=0" target="_blank">UbuntuJava64</a>.</li>
+ 	<li>BADGraph for MAC OSX machines: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/Eaue36-ggQpFlryGFH0YSN0Be-MY-gLgikF5W8FyGI5uww?e=oQ3XcC" target="_blank">MAC</a>;</li>
+ 	<li>BADGraph for Windows machines running<strong> Java 64 </strong>bit: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/ESFUpnAb8HFAqWy73-mwAqYB5HIbCBAyEERyXPrtETbK6w?e=tC1Acb" target="_blank">WINJava64</a>;</li>
+ 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/EeQVAbaMeTVFrSbUXEXp6DgBQWTnl2kPYnUEpzKr3F9tPA?e=a2cCDD" target="_blank">UbuntuJava64</a>.</li>
 </ul>
 <h1>First run</h1>
 <ol>
