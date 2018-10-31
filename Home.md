@@ -17,7 +17,7 @@ The tool is provided with a modern integrated development environment built usi
 <p style="text-align: justify;"><img class="aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/ScreenShot.png" alt="BADGraph" /></p>
 
 <h1>Download and Installation</h1>
-<p style="text-align: justify;"><em>BADGraph</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It currently works on Linux and Mac machines. It does not require any installation process, apart from a working installation of Java 8.
+<p style="text-align: justify;"><em>BADGraph</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It currently runs on Linux and Mac machines. Support for Windows machines is currently under development. BADGraph does not require any installation process, apart from a working installation of Java 8.
 <ul>
  	<li style="text-align: justify;">For more information, visit the corresponding page on the menu on the right.</li>
 </ul>
