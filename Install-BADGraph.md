@@ -20,5 +20,3 @@ Please, download and uncompress the correct version of BADGraph:
 </ol>
 </li>
 </ol>
-
-<img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/qflanLibrary.png" alt="QFLan library missing" />
