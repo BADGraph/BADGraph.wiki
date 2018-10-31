@@ -1,50 +1,30 @@
 # BADGraph
-_Quantitative Modeling and Analysis of Probabilistic Attack Scenarios_
+_Beahvioural Attack Defense Graphs: Quantitative Modeling and Analysis of Probabilistic Attack Scenarios_
 <img class=" aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/BADGraph.png" alt="BADGraph" width="400" />
 
 <h1>Summary</h1>
-<p style="text-align: justify;"><em>QFLan</em> is a software tool for the modeling and analysis of highly reconfigurable systems, including software product lines.</p>
-<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible configurations (or products), like (using a family of reconfigurable vending machines from <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=0">here</a>):
+<p style="text-align: justify;"><em>BADGraph</em> is a software tool for the modeling and analysis of treat modelling scenarios. The supports models considered a generalization of Attack-Defense trees provided enriched with a notion of behaviour for the attacker.</p>
+<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible attack(er)s.
 </p>
 
-<ul>
- 	<li style="text-align: justify;">machines can have a certain maximum cost,</li>
- 	<li style="text-align: justify;">machines serving coffee-based beverages cannot sell tea,</li>
- 	<li style="text-align: justify;">in order to serve cappuccino it is necessary to have the feature of serving also coffee,</li>
-</ul>
-
-Also it is possible to express conditions like:
-<ul>
-  	<li style="text-align: justify;">machines serving cappuccino provided with a coca dispenser can serve chocaccino.</li>
-</ul>
-
-<p style="text-align: justify;">QFLan has been combined with the distributed statistical model checker <a href="http://sysma.imtlucca.it/tools/multivesta/">MultiVeStA</a> to perform efficient quantitative analyses, including questions like:</p>
+<p style="text-align: justify;">BADGraph has been combined with the distributed statistical model checker <a href="http://sysma.imtlucca.it/tools/multivesta/">MultiVeStA</a> to perform efficient quantitative analyses, including questions like:</p>
 
 <ul>
- 	<li style="text-align: justify;">average cost of machines (at varying of time);</li>
- 	<li style="text-align: justify;">probability of installing certain features;</li>
- 	<li style="text-align: justify;">probability of dumping a machine.</li>
+ 	<li style="text-align: justify;">average cost of attacks (at varying of time);</li>
+ 	<li style="text-align: justify;">probability of success of an attack, given a behaviour for the attacker, and quantitative constraints.</li>
 </ul>
 The tool is provided with a modern integrated development environment built using <a href="https://eclipse.org/Xtext/">XTEXT</a> technology, featuring high-level model and property specification languages.
-<p style="text-align: justify;"><img class="aligncenter" src="https://github.com/qflanTeam/QFLan/blob/master/schreenshotMachineLabelled.png" alt="QFLan" /></p>
+<p style="text-align: justify;"><img class="aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/schreenshot.png" alt="BADGraph" /></p>
 
 <h1>Download and Installation</h1>
-<p style="text-align: justify;"><em>QFLAN</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It does not require any installation process, apart from a working installation of Java 8. For more information, visit the following page:</p>
+<p style="text-align: justify;"><em>BADGraph</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It currently works on Linux and Mac machines. It does not require any installation process, apart from a working installation of Java 8. For more information, visit the corresponding page on the menu on the right.</p>
 
-<ul>
- 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install <em>QFLAN</em></a></li>
-</ul>
-
-<p style="text-align: justify;">Instead, the complete source code of QFLan is available in the following page:</p>
-
-<ul>
- 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
-</ul>
+<p style="text-align: justify;">The complete source code of BADGraph is available in the corresponding page of the menu on the right.</p>
 
 <h1>Usage</h1>
-Please refer to the pages 'Modles from ...' for:
+Please refer to the page 'Models from ...' on the menu on the right for:
 <ul>
  	<li>Usage information</li>
- 	<li>Reproducing experiments discussed in papers</li>
- 	<li>Obtaining models described in papers</li>
+ 	<li>Reproducing experiments discussed in the paper</li>
+ 	<li>Obtaining the models described in the paper</li>
 </ul>
