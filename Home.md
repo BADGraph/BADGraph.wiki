@@ -3,8 +3,8 @@ _Beahvioural Attack Defense Graphs: Quantitative Analysis of Probabilistic Attac
 <img class=" aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/BADGraph.png" alt="BADGraph" width="400" />
 
 <h1>Summary</h1>
-<p style="text-align: justify;"><em>BADGraph</em> is a software tool for the modeling and analysis of treat modelling scenarios. The supports models considered a generalization of Attack-Defense trees provided enriched with a notion of behaviour for the attacker.</p>
-<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible attack(er)s.
+<p style="text-align: justify;"><em>BADGraph</em> is a software tool for the modeling and analysis of treat modelling scenarios. The tool supports a generalization of Attack-Defense trees enriched with a notion of behaviour for the attacker.</p>
+<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify attack models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible attacks and attackers.
 </p>
 
 <p style="text-align: justify;">BADGraph has been combined with the distributed statistical model checker <a href="http://sysma.imtlucca.it/tools/multivesta/">MultiVeStA</a> to perform efficient quantitative analyses, including questions like:</p>
