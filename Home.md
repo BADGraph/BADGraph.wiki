@@ -1,6 +1,6 @@
 # BADGraph
 _Quantitative Modeling and Analysis of Probabilistic Attack Scenarios_
-<img class=" aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/logo.png" alt="BADGraph" width="200" height="184" />
+<img class=" aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/BADGraph.png" alt="BADGraph" width="200" height="184" />
 
 <h1>Summary</h1>
 <p style="text-align: justify;"><em>QFLan</em> is a software tool for the modeling and analysis of highly reconfigurable systems, including software product lines.</p>
