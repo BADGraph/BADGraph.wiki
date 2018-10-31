@@ -1,5 +1,6 @@
 BADGraph is a multi-platform application. It currently runs on Linux and Mac machines. Support for Windows machines is currently under development.
 
+<h1>Installation</h1>
 BADGraph does not require any installation process, apart from a working installation of <strong>Java 8</strong>:
 <ul>
  	<li>Install <strong>Java 8</strong> from <a href="https://java.com/en/download/"  target="_blank">here</a>.</li>
