@@ -1,7 +1,5 @@
 # BADGraph
-_Beahvioural Attack Defense Graphs for_
-
-_Quantitative Modeling and Analysis of Probabilistic Attack Scenarios_
+_Beahvioural Attack Defense Graphs: Quantitative Analysis of Probabilistic Attack Scenarios_
 <img class=" aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/BADGraph.png" alt="BADGraph" width="400" />
 
 <h1>Summary</h1>
