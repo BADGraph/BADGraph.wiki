@@ -1,7 +1,7 @@
 This page provides additional material for the following draft:
 <ul>
  	<li><a href="https://www.dropbox.com/s/qrduy1o4lbdy1dg/paper.pdf?dl=0">A Framework for Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the 8th International Conference on Principles of Security and Trust (POST'19)</li>
-
+</ul>
 For reproducibility, we provide a <a href="TODO">BADGraph project</a> containing all models and experiments described in the draft.
 
 To use it:
