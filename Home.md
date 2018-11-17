@@ -15,7 +15,7 @@ _**Beahvioural Attack Defense Graphs** for the Quantitative Analysis of Probabil
  	<li style="text-align: justify;">probability of success of an attack, given a behaviour for the attacker, and quantitative constraints.</li>
 </ul>
 The tool is provided with a modern integrated development environment built using <a href="https://eclipse.org/Xtext/">XTEXT</a> technology, featuring high-level model and property specification languages.
-<p style="text-align: justify;"><img class="aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/ScreenShot.png" alt="BADGraph" /></p>
+<p style="text-align: justify;"><img class="aligncenter" src="https://github.com/BADGraph/BADGraph/blob/master/screenshot2.png" alt="BADGraph" /></p>
 
 <h1>Download and Installation</h1>
 <p style="text-align: justify;"><em>BADGraph</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It currently runs on Linux and Mac machines. Support for Windows machines is currently under development. 
