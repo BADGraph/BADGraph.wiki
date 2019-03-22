@@ -1,6 +1,6 @@
 This page provides additional material for the following draft:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/sehw7wm0uyx9j60/paper.pdf?dl=0">BADGraph: Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the 8th International Conference on Principles of Security and Trust (POST'19)</li>
+ 	<li><a href="https://www.dropbox.com/s/6b86gjrlk7ca4d7/paper.pdf?dl=1">BADGraph: Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the <a href=http://formalmethods2019.inesctec.pt/">23RD INTERNATIONAL SYMPOSIUM ON FORMAL METHODS – 3RD WORLD CONGRESS ON FORMAL METHODS (FM'19)</a></li>
 </ul>
 For reproducibility, we provide a <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/EaWF7i3fXcpDqxWMl5jQ_F4BfOvKu3QMLfU9cKO8MUd9pA?e=yAdeWT">BADGraph project</a> containing all models and experiments described in the draft.
 
