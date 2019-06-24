@@ -1,6 +1,6 @@
 This page provides additional material for the following draft:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/x3rbvz3cy9ylbn9/paper.pdf?dl=1">BADGraph: Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the <a href=http://ifm2019.hvl.no/">15th International Conference on integrated Formal Methods (IFM'19)</a></li>
+ 	<li><a href="https://www.dropbox.com/s/x3rbvz3cy9ylbn9/paper.pdf?dl=1">BADGraph: Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the <a href="http://ifm2019.hvl.no">15th International Conference on integrated Formal Methods (IFM'19)</a></li>
 </ul>
 For reproducibility, we provide a BADGraph project containing all models and experiments described in the draft.
 
