@@ -8,9 +8,9 @@ BADGraph does not require any installation process, apart from a working install
 Please, download and uncompress the correct version of BADGraph:
 <ul>
  	<li>BADGraph for MAC OSX machines: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/Eaue36-ggQpFlryGFH0YSN0Be-MY-gLgikF5W8FyGI5uww?e=LX8rAe" target="_blank">MAC</a>;</li>
- 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/EeQVAbaMeTVFrSbUXEXp6DgBQWTnl2kPYnUEpzKr3F9tPA?e=a2cCDD" target="_blank">UbuntuJava64</a>;</li>
+ 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://zenodo.org/record/3258223/files/BADGraph-linux64.zip?download=1" target="_blank">UbuntuJava64</a>;</li>
 <!--
- 	<li>BADGraph for Windows machines running<strong> Java 64 </strong>bit: <a href="https://dtudk-my.sharepoint.com/:u:/g/personal/anvan_win_dtu_dk/ESFUpnAb8HFAqWy73-mwAqYB5HIbCBAyEERyXPrtETbK6w?e=tC1Acb" target="_blank">WINJava64</a>.</li>
+ 	<li>BADGraph for Windows machines running<strong> Java 64 </strong>bit: <a href="https://zenodo.org/record/3258223/files/BADGraph.dmg?download=1" target="_blank">WINJava64</a>.</li>
 -->
 </ul>
 <h1>First run</h1>
