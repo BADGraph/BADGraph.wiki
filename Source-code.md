@@ -1,4 +1,4 @@
-The complete source code of BADGraph is available <a href="https://drive.google.com/file/d/1B1ViDEKeS39ljAvP14JVQL03O-GWw3Ak/view?usp=sharing">here</a>
+The complete source code of BADGraph is available <a href="https://drive.google.com/uc?id=1B1ViDEKeS39ljAvP14JVQL03O-GWw3Ak&export=download">here</a>
 
 In order to build the code it is necessary to:
 <ul>
