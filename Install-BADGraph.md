@@ -7,8 +7,8 @@ BADGraph does not require any installation process, apart from a working install
 </ul>
 Please, download and uncompress the correct version of BADGraph:
 <ul>
- 	<li>BADGraph for MAC OSX machines: <a href="https://zenodo.org/record/3258223/files/BADGraph.dmg?download=1" target="_blank">MAC</a>;</li>
- 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://zenodo.org/record/3258223/files/BADGraph-linux64.zip?download=1" target="_blank">UbuntuJava64</a>;</li>
+ 	<li>BADGraph for MAC OSX machines: <a href="https://drive.google.com/uc?id=1WkRMUb3CgOqqmzuoHXCoAy9P2XXYsLOy&export=download" target="_blank">MAC</a>;</li>
+ 	<li>BADGraph for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://drive.google.com/uc?authuser=1&id=1WgfveKfmnL_TVlRmca_8K8-Q6ZO2h2WJ&export=download" target="_blank">UbuntuJava64</a>;</li>
 <!--
  	<li>BADGraph for Windows machines running<strong> Java 64 </strong>bit: <a href="null" target="_blank">WINJava64</a>.</li>
 -->
