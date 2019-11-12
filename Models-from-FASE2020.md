@@ -1,6 +1,6 @@
 This page provides additional material for the following draft:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/0p1vylxz6g8h089/fase20.pdf?dl=1">BADGraph: a Tool for 
+ 	<li><a href="https://www.dropbox.com/s/sr4iibalxm497k2/fase20.pdf?dl=1">BADGraph: a Tool for 
 Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the <a href="https://www.etaps.org/2020/fase">23rd International Conference on Fundamental Approaches to Software Engineering (FASE'20)</a></li>
 </ul>
 For reproducibility, we provide a BADGraph project containing all models and experiments described in the draft.
