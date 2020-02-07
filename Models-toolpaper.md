@@ -7,7 +7,7 @@ For reproducibility, we provide a BADGraph project containing all models and ex
 
 To use it:
 <ol>
- 	<li>Download the archive from <a href="https://github.com/BADGraph/BADGraph/blob/master/FASE2020.zip?raw=true">here</a></li>
+ 	<li>Download the archive from <a href="https://github.com/BADGraph/BADGraph/blob/master/modelsToolPaper.zip?raw=true">here</a></li>
  	<li>Decompress the archive</li>
  	<li>Launch BADGraph</li>
         <li>From the top menu bar click on <strong>File</strong>, and select <strong>Import</strong>.</li>
