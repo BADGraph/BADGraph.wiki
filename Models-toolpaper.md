@@ -1,7 +1,7 @@
 This page provides additional material for the following draft:
 <ul>
  	<li><a href="https://github.com/BADGraph/BADGraph/blob/master/toolPaper.pdf?raw=true">BADGraph: a Tool for 
-Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a>, recently submitted at the <a href="https://www.etaps.org/2020/fase">23rd International Conference on Fundamental Approaches to Software Engineering (FASE'20)</a></li>
+Quantitative Modeling and Analysis of Probabilistic Attack Scenarios</a></li>
 </ul>
 For reproducibility, we provide a BADGraph project containing all models and experiments described in the draft.
 
