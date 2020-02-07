@@ -6,7 +6,7 @@ For reproducibility, we provide a BADGraph project containing all models and ex
 
 To use it:
 <ol>
- 	<li>Download the archive from <a href="https://zenodo.org/record/3258223/files/IFM2019.zip?download=1">here</a></li>
+ 	<li>Download the archive from <a href="https://zenodo.org/record/3258223/files/modelsMainPaper.zip?download=1">here</a></li>
  	<li>Decompress the archive</li>
  	<li>From the top menu bar click on <strong>File</strong>, and select <strong>Import</strong>.</li>
  	<li>Choose <strong>General</strong>, select <strong>Existing Projects into Workspace</strong> and click <strong>Next</strong>.</li>
